@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">My Portfolio</h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="home">
+
+    <div class="home-content">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>Ranjani Kumari</h1>
+
+        <h2>B.Tech Computer Science Student</h2>
+
+        <p>
+            I am a passionate Computer Science student interested
+            in Web Development, Programming and Technology.
+            I love learning new skills and creating projects.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+        <a href="#projects" class="btn">My Projects</a>
+
+        <div class="social-icons">
+
+            <a href="https://www.linkedin.com/" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="https://github.com/" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="mailto:yourmail@gmail.com">
+                <i class="fas fa-envelope"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="home-image">
+
+        <img src="images/profile.jpg" alt="My Profile Photo">
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <div class="about-content">
+
+        <h3>Final Year B.Tech Student</h3>
+
+        <p>
+            Hello! My name is Ranjani Kumari. I am a final-year
+            B.Tech Computer Science and Engineering student.
+
+            I am interested in Web Development, Python Programming
+            and Software Development.
+
+            I enjoy learning new technologies and developing
+            practical projects to improve my technical skills.
+
+            My goal is to become a skilled Software Developer
+            and build a successful career in the IT industry.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skill-box">
+            <i class="fab fa-html5"></i>
+            <h3>HTML</h3>
+            <p>Web Page Structure</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p>Website Designing</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Web Interactivity</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fab fa-python"></i>
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fab fa-java"></i>
+            <h3>Java</h3>
+            <p>Object-Oriented Programming</p>
+        </div>
+
+        <div class="skill-box">
+            <i class="fas fa-database"></i>
+            <h3>DBMS</h3>
+            <p>Database Management</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Education Section -->
+<section id="education" class="education">
+
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-container">
+
+        <div class="education-box">
+
+            <h3>Bachelor of Technology (B.Tech)</h3>
+
+            <p>Computer Science and Engineering</p>
+
+            <p>Siddartha Institute of Science and Technology</p>
+
+            <p>Final Year</p>
+
+        </div>
+
+        <div class="education-box">
+
+            <h3>Intermediate</h3>
+
+            <p>college Name: B.N Inter college Indour</p>
+
+            <p>Board: BSEB</p>
+            <p>Passing year: 2023</p>
+
+        </div>
+
+        <div class="education-box">
+
+            <h3>School Education</h3>
+
+            <p>School Name: Baldeo high school Dinara</p>
+
+            <p>Passing Year: 2021</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="projects-container">
+
+        <div class="project-box">
+
+            <i class="fas fa-leaf"></i>
+
+            <h3>ChilliNexis</h3>
+
+            <p>
+                Intelligent Deep Learning System for Chilli Plant
+                Disease Detection and Health Analysis.
+
+                This project uses Deep Learning and Computer Vision
+                to identify chilli plant diseases and analyze
+                plant health.
+            </p>
+
+            <span>Python | Deep Learning | CNN | Flask</span>
+
+        </div>
+
+        <div class="project-box">
+
+            <i class="fas fa-laptop-code"></i>
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A responsive personal portfolio website to
+                showcase my skills, education, projects
+                and professional information.
+            </p>
+
+            <span>HTML | CSS | JavaScript</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <div class="contact-container">
+
+        <p><i class="fas fa-envelope"></i>
+       ranjaniku33@gmail.com</p>
+
+        <p><i class="fas fa-phone"></i>
+        +91-s7765802514</p>
+
+        <p><i class="fas fa-map-marker-alt"></i>
+        Andhra Pradesh, India</p>
+
+    </div>
+
+    <form id="contactForm">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+
+    </form>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <p>Copyright © 2026 Ranjani Kumari | All Rights Reserved</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
